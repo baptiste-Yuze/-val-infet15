@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Studio Vinyle</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="entete">
+      <h1>Studio Vinyle</h1>
+      <p>Épreuve INFET15. Lis le fichier SUJET.md avant de commencer.</p>
+    </header>
+
+    <main>
+      <section class="partie" id="a1">
+        <h2>A1. Le bouton</h2>
+        <button class="pad" type="button">Lancer le morceau</button>
+      </section>
+
+      <section class="partie" id="a2">
+        <h2>A2. La platine</h2>
+        <div class="platine" aria-hidden="true">
+          <div class="vinyle"><span class="etiquette"></span></div>
+        </div>
+      </section>
+
+      <section class="partie" id="a3">
+        <h2>A3. La fiche</h2>
+        <article class="fiche" tabindex="0">
+          <div class="fiche__interieur">
+            <div class="fiche__face">
+              <h3>Face A</h3>
+              <p>Survole la fiche</p>
+            </div>
+            <div class="fiche__dos">
+              <h3>Face B</h3>
+              <p>Enregistrée en une seule prise, un soir d'orage.</p>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="partie" id="a4">
+        <h2>A4. Le bac</h2>
+        <ul class="bac">
+          <li class="album"><strong>Nuit blanche</strong>1974</li>
+          <li class="album"><strong>Ligne 9</strong>1981</li>
+          <li class="album"><strong>Rouge vif</strong>1989</li>
+          <li class="album"><strong>Marée haute</strong>1995</li>
+          <li class="album"><strong>Cinq heures</strong>2003</li>
+          <li class="album"><strong>Retour</strong>2011</li>
+        </ul>
+      </section>
+
+      <section class="partie" id="b">
+        <h2>B. La scène 3D</h2>
+        <div class="vitrine">
+          <canvas id="scene" aria-label="Une platine en 3D"></canvas>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
